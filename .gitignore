@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Development artifacts (BMAD framework)
+_bmad/
+_bmad-output/
+.agent/
+
+# Claude Code local config
+.claude/
+
+# Internal documentation (generated)
+docs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Build artifacts
+dist/
+build/

@@ -1,0 +1,40 @@
+{
+  "name": "kezaco",
+  "version": "1.1.0",
+  "description": "Make Claude Code speak plain language 🗣️ - Customizable verbosity levels and risk indicators",
+  "main": "lib/index.js",
+  "bin": {
+    "kezaco": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node bin/cli.js status"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "cli",
+    "french",
+    "english",
+    "explain",
+    "ai",
+    "beginner-friendly",
+    "verbosity",
+    "levels",
+    "risk-indicators",
+    "learning",
+    "accessibility"
+  ],
+  "author": "Antoine Oriol <antoine@techno.studio>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/studiotechno/kezaco.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/"
+  ]
+}
